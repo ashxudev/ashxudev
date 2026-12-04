@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 ### Current Projects:
-- 🏜️ **[Arrakis](https://mods.factorio.com/mod/arrakis)** – Dune planetary Factorio mod
+- 🏜️ **[Arrakis](https://mods.factorio.com/mod/arrakis)** – Dune planetary factorio mod
 - ⚙️ **[Jensen World](https://mods.factorio.com/mod/gpu_factorio_mod)** – semiconductor factorio mod
 
 ### Past Projects:
